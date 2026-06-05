@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi 👋 I'm Heet
 
-<!--
-**theheetchaudhari/theheetchaudhari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-Year Engineering Student
 
-Here are some ideas to get you started:
+💡 Learning programming and web development through coursework, projects, and self-study.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently Learning
+
+* Java & Data Structures and Algorithms
+* Web Development
+* Modern Development Tools
+
+## 🛠️ Projects
+
+### 🌍 Nirvaan EarthLab
+
+Working on sustainability-focused solutions and environmental impact awareness projects.
+
+### 💻 Web Development Projects
+
+Built small web projects to learn HTML, CSS, JavaScript, and modern development workflows.
+
+## 🌱 Current Focus
+
+* Strengthening DSA fundamentals
+* Building better projects
+* Learning by creating
+
+> Still learning, still building.
